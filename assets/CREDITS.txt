@@ -1,0 +1,1 @@
+Credits (CC0): Poly Haven textures/HDRI/furniture (polyhaven.com); Kenney Car Kit (kenney.nl); Quaternius Ultimate Animated Character Pack (quaternius.com). three.js water normals (MIT).

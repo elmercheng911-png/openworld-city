@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>寶島新城 New Formosa City</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230b1226%27/%3E%3Cpath d=%27M5 26V12l6-4v18zM13 26V6l7 3v17zM22 26V14l5 3v9z%27 fill=%27%23ffd966%27/%3E%3C/svg%3E"><meta name="theme-color" content="#0b1226">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#000;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color:#fff;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block}
+#loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#0b1226;font-size:22px;z-index:50}
+#fade{position:fixed;inset:0;background:#000;opacity:0;transition:opacity .35s;pointer-events:none;z-index:20}
+#mini{position:fixed;right:14px;top:14px;width:180px;height:180px;border-radius:50%;border:3px solid #fffa;box-shadow:0 2px 12px #0008}
+#bname{position:fixed;left:16px;top:14px;font-size:20px;text-shadow:0 2px 6px #000;line-height:1.3}#bname span{font-size:14px;opacity:.85}
+#prompt{position:fixed;left:50%;bottom:120px;transform:translateX(-50%);background:#000a;padding:10px 18px;border-radius:24px;font-size:18px;display:none;border:1px solid #3f9}
+#toast{position:fixed;left:50%;top:22%;transform:translateX(-50%);font-size:24px;text-shadow:0 2px 8px #000;opacity:0;transition:opacity .4s;pointer-events:none}
+#fps{position:fixed;left:16px;bottom:10px;font-size:12px;opacity:.6}
+#help{position:fixed;left:16px;bottom:30px;background:#0009;padding:10px 14px;border-radius:10px;font-size:13px;line-height:1.6}
+.hide{display:none!important}
+#bigmap{position:fixed;inset:0;background:#000c;display:flex;align-items:center;justify-content:center;z-index:30}#bigc{border:2px solid #fff6;cursor:crosshair}
+#bigmap .tip{position:absolute;top:10px;width:100%;text-align:center;font-size:14px}
+.btns{position:fixed;right:16px;bottom:18px;display:none;flex-wrap:wrap;gap:10px;width:200px;justify-content:flex-end}
+.btns button,#topbtns button{width:58px;height:58px;border-radius:50%;border:2px solid #fff8;background:#0007;color:#fff;font-size:16px;font-weight:bold}
+#topbtns{position:fixed;right:200px;top:16px;display:flex;gap:8px}#topbtns button{width:46px;height:46px;font-size:13px}
+button.glow{background:#1a7f4acc!important;border-color:#3f9!important}
+#joy{position:fixed;left:30px;bottom:40px;width:130px;height:130px;border-radius:50%;background:#fff2;border:2px solid #fff5;display:none}#knob{position:absolute;left:40px;top:40px;width:50px;height:50px;border-radius:50%;background:#fff8}
+body.mobile .btns,body.mobile #joy{display:flex}body.mobile #joy{display:block}body.mobile #help{display:none}body.mobile #mini{width:130px;height:130px}body.mobile #topbtns{right:156px}
+</style></head><body>
+<div id="loading">載入城市中… Loading city…</div>
+<div id="fade"></div><canvas id="mini" width="360" height="360"></canvas><div id="bname"></div><div id="prompt"></div><div id="toast"></div><div id="fps"></div>
+<div id="help">WASD 移動 · Shift 跑 · 空白鍵 跳 · 滑鼠拖曳 轉視角 · 滾輪 縮放<br>E 進入/離開建築 · F 上/下車 · M 地圖(點擊可傳送) · N 日/夜 · G 切換AI模型/程序模型 · Q 畫質 · H 隱藏說明</div>
+<div id="bigmap" class="hide"><div class="tip">城市地圖 City Map — 點建築傳送 Click to fast-travel · M 關閉</div><canvas id="bigc"></canvas></div>
+<div id="joy"><div id="knob"></div></div>
+<div class="btns"><button id="btnF">車</button><button id="btnE">進入</button><button id="btnR">跑</button><button id="btnJ">跳</button></div>
+<div id="topbtns"><button id="btnM">地圖</button><button id="btnN">日夜</button><button id="btnG">模型</button><button id="btnQ">畫質</button></div>
+<script type="module" src="main.js"></script></body></html>
