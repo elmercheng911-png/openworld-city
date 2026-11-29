@@ -20,8 +20,7 @@
    "geom_shop6.jpg",
    "geom_shop7.jpg",
    "geom_shop8.jpg"
-  ],
-  "vid": "geom.mp4"
+  ]
  },
  "fishbone": {
   "ext": "fishbone_ext.jpg",
@@ -31,8 +30,7 @@
    "fishbone_int2.jpg",
    "fishbone_int3.jpg",
    "fishbone_int4.jpg"
-  ],
-  "vid": "fishbone.mp4"
+  ]
  },
  "cityaq": {
   "ext": "cityaq_ext.jpg",
@@ -42,8 +40,7 @@
    "cityaq_int2.jpg",
    "cityaq_int3.jpg",
    "cityaq_int4.jpg"
-  ],
-  "vid": "cityaq.mp4"
+  ]
  },
  "cafe01": {
   "ext": "cafe01_ext.jpg",
@@ -53,8 +50,7 @@
    "cafe01_int2.jpg",
    "cafe01_int3.jpg",
    "cafe01_int4.jpg"
-  ],
-  "vid": "cafe01.mp4"
+  ]
  },
  "sail": {
   "ext": "sail_ext.jpg",
@@ -64,8 +60,7 @@
    "sail_int2.jpg",
    "sail_int3.jpg",
    "sail_int4.jpg"
-  ],
-  "vid": "sail.mp4"
+  ]
  },
  "submerge": {
   "ext": "submerge_ext.jpg",
@@ -75,8 +70,7 @@
    "submerge_int2.jpg",
    "submerge_int3.jpg",
    "submerge_int4.jpg"
-  ],
-  "vid": "submerge.mp4"
+  ]
  },
  "curved": {
   "ext": "curved_ext.jpg",
@@ -86,8 +80,7 @@
    "curved_int2.jpg",
    "curved_int3.jpg",
    "curved_int4.jpg"
-  ],
-  "vid": "curved.mp4"
+  ]
  },
  "nordic": {
   "ext": "nordic_ext.jpg",
@@ -96,8 +89,7 @@
    "nordic_int1.jpg",
    "nordic_int2.jpg",
    "nordic_int3.jpg"
-  ],
-  "vid": "nordic.mp4"
+  ]
  },
  "flow": {
   "ext": "flow_ext.jpg",
@@ -107,8 +99,7 @@
    "flow_int2.jpg",
    "flow_int3.jpg",
    "flow_int4.jpg"
-  ],
-  "vid": "flow.mp4"
+  ]
  },
  "sky": {
   "ext": "sky_ext.jpg",
@@ -117,8 +108,7 @@
    "sky_int1.jpg",
    "sky_int2.jpg",
    "sky_int3.jpg"
-  ],
-  "vid": "sky.mp4"
+  ]
  },
  "tower": {
   "ext": "tower_ext.jpg",
@@ -128,8 +118,7 @@
    "tower_int2.jpg",
    "tower_int3.jpg",
    "tower_int4.jpg"
-  ],
-  "vid": "tower.mp4"
+  ]
  },
  "c05": {
   "ext": "c05_ext.jpg",
@@ -138,8 +127,7 @@
    "c05_int1.jpg",
    "c05_int2.jpg",
    "c05_int3.jpg"
-  ],
-  "vid": "c05.mp4"
+  ]
  },
  "c06": {
   "ext": "c06_ext.jpg",
@@ -148,8 +136,7 @@
    "c06_int1.jpg",
    "c06_int2.jpg",
    "c06_int3.jpg"
-  ],
-  "vid": "c06.mp4"
+  ]
  },
  "ch06": {
   "ext": "ch06_ext.jpg",
